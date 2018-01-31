@@ -1,0 +1,50 @@
+# Accounts
+
+`Nano::Accounts` is used to perform bulk actions on multiple accounts and to optionally instantiate individual `Nano::Account` objects using Array-like syntax.
+
+## Standard Methods
+
+* accounts_balances
+* accounts_create(wallet:, count:[, work:])
+* accounts_frontiers
+* accounts_pending(count:[, threshold:, source:])
+
+## Helper Methods
+
+* balances
+* create(wallet:, count:[, work:])
+* frontiers
+* pending(count:, [threshold:, source:])
+
+## Array-like syntax for instantiating Nano::Account objects:
+
+```ruby
+  accounts = Nano::Acounts.new(%w[xrb_address1 xrb_address2 xrb_address3])
+ 
+  # Retrieving by index
+  accounts[0]
+  # => <Nano::Account @address='xrb_address1'>
+  accounts.first
+  # => <Nano::Account @address='xrb_address1'>
+  accounts[1]
+  # => <Nano::Account @address='xrb_address2'>
+  accounts.first
+  # => <Nano::Account @address='xrb_address2'>
+  accounts[2]
+  # => <Nano::Account @address='xrb_address3'>
+  accounts.third
+  # => <Nano::Account @address='xrb_address3'>
+
+  # Iterating
+  accounts.each do |account|
+    puts account.inspect
+  end
+  # => <Nano::Account @address='xrb_address1'>
+  # => <Nano::Account @address='xrb_address2'>
+  # => <Nano::Account @address='xrb_address3'>
+
+  # Appending
+  accounts << 'xrb_address4'
+  accounts[3]
+  # => <Nano::Account @address='xrb_address4'>
+```

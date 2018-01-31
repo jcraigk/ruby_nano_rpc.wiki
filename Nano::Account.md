@@ -1,0 +1,45 @@
+# Account
+
+`Nano::Account` is used to interact with a Nano account.
+
+## Standard Methods
+* account_balance
+* account_block_count
+* account_info
+* account_create(wallet:[, work:])
+* account_history(count:)
+* account_list
+* account_move(wallet:, source:, accounts:)
+* account_key
+* account_remove(wallet:)
+* account_representative
+* account_representative_set(wallet:, representative:)
+* account_weight
+* delegators
+* delegators_count
+* frontiers(count:)
+* frontier_count
+* ledger(count:[, representative:, weight:, pending:, sorting:])
+* validate_account_number
+* pending(count:[, threshold:, exists:)
+* payment_wait(amount:, timeout:)
+* work_get
+* work_set
+
+## Helper Methods
+* balance
+* block_count
+* create(wallet:, work:)
+* history(count:)
+* info
+* key
+* list
+* move(wallet:, source:, accounts:)
+* wallet_work(wallet:)
+* wallet_work_set(wallet:, work:)
+* pending_balance AKA balance_pending
+* pending_blocks(count:, threshold: nil, exists: nil) AKA blocks_pending
+* remove(wallet:)
+* representative
+* representative_set(wallet:, representative:)
+* weight

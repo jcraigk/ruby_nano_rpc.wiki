@@ -8,7 +8,6 @@
 * account_info
 * account_create(wallet:[, work:])
 * account_history(count:)
-* account_list
 * account_move(wallet:, source:, accounts:)
 * account_key
 * account_remove(wallet:)
@@ -33,7 +32,6 @@
 * history(count:)
 * info
 * key
-* list
 * move(wallet:, source:, accounts:)
 * wallet_work(wallet:)
 * wallet_work_set(wallet:, work:)

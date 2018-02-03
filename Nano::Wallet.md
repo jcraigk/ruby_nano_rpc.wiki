@@ -4,6 +4,7 @@
 
 ## Standard Methods
 * account_list
+* account_remove(account:)
 * password_change(password:)
 * password_enter(password:)
 * password_valid
@@ -51,6 +52,7 @@
 * pending_balance
 * pending_blocks(count:[, threshold:, source:])
 * receive_block(account:, block:)
+* remove_account(account:)
 * representative
 * republish(count:)
 * account_work_set(account:, work:) AKA set_account_work

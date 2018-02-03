@@ -4,6 +4,7 @@
 
 ## Standard Methods
 
+* account_move(wallet:, source:)
 * accounts_balances
 * accounts_create(wallet:, count:[, work:])
 * accounts_frontiers
@@ -14,6 +15,7 @@
 * balances
 * create(wallet:, count:[, work:])
 * frontiers
+* move(from:, to:)
 * pending(count:, [threshold:, source:])
 
 ## Array-like syntax for instantiating Nano::Account objects:

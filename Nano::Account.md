@@ -32,7 +32,7 @@
 * history(count:)
 * info
 * key
-* move(wallet:, source:, accounts:)
+* move(from:, to:)
 * wallet_work(wallet:)
 * wallet_work_set(wallet:, work:)
 * pending_balance AKA balance_pending

@@ -3,6 +3,7 @@
 `Nano::Wallet` is used to interact with a Nano wallet and accounts contained within.
 
 ## Standard Methods
+* account_list
 * password_change(password:)
 * password_enter(password:)
 * password_valid

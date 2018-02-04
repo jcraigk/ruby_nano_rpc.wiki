@@ -2,6 +2,8 @@
 
 `Nano::Wallet` is used to interact with a Nano wallet and accounts contained within.
 
+If a method requires only a single argument, the argument literal can be passed without the key. For example, change_password('password') is the same as change_password(new_password: 'password').
+
 ## Standard Methods
 * account_create([work:])
 * accounts_create(count:[, work:])

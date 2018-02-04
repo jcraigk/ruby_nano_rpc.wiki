@@ -1,7 +1,0 @@
-[Nano::Account](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Account)
-
-[Nano::Accounts](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Accounts)
-
-[Nano::Node](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Node)
-
-[Nano::Wallet](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Wallet)

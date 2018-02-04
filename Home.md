@@ -1,0 +1,1 @@
+<https://github.com/jcraigk/ruby_nano_rpc/wiki/Proxy-Object-Reference>

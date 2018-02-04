@@ -42,6 +42,7 @@
 * unchecked_get(hash:)
 * unchecked_keys(key:, count:)
 * version
+* wallet_create
 * work_cancel(hash:)
 * work_generate(hash:)
 * work_peer_add(address: port:)
@@ -51,7 +52,8 @@
 
 ## Helper Methods
 * account_containing_block(hash:)
-* available
+* available_nano
+* create_wallet
 * krai_from(amount:)
 * krai_to(amount:)
 * mrai_from(amount:)

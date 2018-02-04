@@ -10,7 +10,12 @@ To create a new instance, pass it a wallet address:
 account = Nano::Account.new('xrb_someaddress1234')
 ```
 
-Now you're ready to call methods on it. All raw RPC actions are provided as standard methods. There are also helper methods to ease interaction with the API.
+Now you're ready to call methods on `account`. All raw RPC actions are provided as standard methods. There are also helper methods to ease interaction with the API.
+
+```ruby
+account.balance
+# => 100
+```
 
 ## Standard Methods
 * account_balance

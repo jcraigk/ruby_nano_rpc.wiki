@@ -1,6 +1,8 @@
 # Node
 
-`Nano::Node` is used to interact with a Nano node.  It provides control mechanisms for the node, query methods for the network, and utility methods.  It does not need to be instantiated; all methods are provided at both the class and instance levels.
+`Nano::Node` is used to interact with a Nano node.  It provides control mechanisms for the node, query methods for the network, and utility methods.  All methods are provided at both the class and instance levels.
+
+If a method requires only a single argument, the argument literal can be passed without the key.  For example, `krai_from_raw(100)` is the same as `krai_from_raw(amount: 100)`.
 
 ## Standard Methods
 * available_supply
@@ -54,11 +56,5 @@
 * account_containing_block(hash:)
 * available_nano
 * create_wallet
-* krai_from(amount:)
-* krai_to(amount:)
-* mrai_from(amount:)
-* mrai_to(amount:)
 * pending_exists?(hash:)
-* rai_from(amount:)
-* rai_to(amount:)
 * work_valid?(work:, hash:)

@@ -26,11 +26,36 @@ accounts.first.address
 # => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000000'
 ```
 
-And let's see what the balance is on the last one.
+What's the balance on the last one?
 
 ```ruby
 accounts.last.balance
 # => 0
 ```
+
+Let's create a second wallet.
+
+```ruby
+wallet2 = Nano::Node.create_wallet
+```
+
+We'll move our first account into the second wallet.
+
+```ruby
+accounts.first.move(from: wallet.seed, to: wallet2.seed)
+```
+
+Now let's re-query our wallets to see their accounts:
+
+```ruby
+wallet.accounts.size
+# => 2
+wallet2.accounts.size
+# => 1
+account = wallet.accounts.first
+account.address
+# => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
+```
+
 
 More coming...

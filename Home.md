@@ -5,4 +5,4 @@
 * [Nano::Wallet](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Wallet)
 
 ### Workflows
-* [Wallet Management] https://github.com/jcraigk/ruby_nano_rpc/wiki/Wallet-Management
+* [Wallet Management](https://github.com/jcraigk/ruby_nano_rpc/wiki/Wallet-Management)

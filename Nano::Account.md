@@ -20,7 +20,7 @@
 * frontier_count
 * ledger(count:[, representative:, weight:, pending:, sorting:])
 * validate_account_number
-* pending(count:[, threshold:, exists:)
+* pending(count:[, threshold:, exists:])
 * payment_wait(amount:, timeout:)
 * work_get
 * work_set
@@ -28,15 +28,13 @@
 ## Helper Methods
 * balance
 * block_count
-* create(wallet:, work:)
 * history(count:)
 * info
 * key
 * move(from:, to:)
-* wallet_work(wallet:)
 * wallet_work_set(wallet:, work:)
-* pending_balance AKA balance_pending
-* pending_blocks(count:, threshold: nil, exists: nil) AKA blocks_pending
+* pending_balance (alias: balance_pending)
+* pending_blocks(count:, threshold: nil, exists: nil) (alias: blocks_pending)
 * remove(wallet:)
 * representative
 * representative_set(wallet:, representative:)

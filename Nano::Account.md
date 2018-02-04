@@ -4,6 +4,12 @@
 
 If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)`.
 
+To create a new instance, pass it a wallet address:
+
+```ruby
+account = Nano::Account.new('xrb_someaddress1234')
+```
+
 ## Standard Methods
 * account_balance
 * account_block_count

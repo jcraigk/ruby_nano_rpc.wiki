@@ -1,6 +1,16 @@
 # Node
 
-`Nano::Node` is used to interact with a Nano node.  It provides control mechanisms for the node, query methods for the network, and utility methods.  All methods are provided at both the class and instance levels.
+`Nano::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.  All methods are provided at both the class and instance levels.
+
+```ruby
+node = Nano::Node.new
+node.available_nano
+# => 133248290
+Nano::Node.available_nano
+# => 133248290
+```
+
+All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
 If a method requires only a single argument, the argument literal can be passed without the key.  For example, `krai_from_raw(100)` is the same as `krai_from_raw(amount: 100)`.
 

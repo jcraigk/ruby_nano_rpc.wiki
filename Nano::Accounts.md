@@ -1,6 +1,16 @@
 # Accounts
 
-`Nano::Accounts` is used to perform bulk actions on multiple accounts and to optionally instantiate individual `Nano::Account` objects using Array-like syntax.
+`Nano::Accounts` is used to perform bulk actions on multiple accounts and to optionally instantiate individual `Nano::Account` objects using Array-like syntax. To create a new instance, pass it an array of account addresses:
+
+```ruby
+accounts = Nano::Accounts.new(%w[xrb_someaddress1234 xrb_someaddress5678])
+accounts.balances
+# => {"xrb_someaddress1234"=>100, "xrb_someaddress5678"=>200}
+accounts.first.balance
+# => 100
+```
+
+All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
 ## Standard Methods
 

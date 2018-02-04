@@ -13,12 +13,21 @@
 ## Helper Methods
 
 * balances
-* create(wallet:, count:[, work:])
+* pending_balances (alias: balances_pending)
 * frontiers
 * move(from:, to:)
-* pending(count:, [threshold:, source:])
+* pending(count:[, threshold:, source:]) (alias: pending_blocks)
+* []
+* <<
+* each
+* first
+* second
+* third
+* last
 
-## Array-like syntax for instantiating Nano::Account objects:
+## Examples
+
+### Array-like syntax for instantiating Nano::Account objects from Nano::Accounts:
 
 ```ruby
   accounts = Nano::Acounts.new(%w[xrb_address1 xrb_address2 xrb_address3])
@@ -36,6 +45,7 @@
   # => <Nano::Account @address='xrb_address3'>
   accounts.third
   # => <Nano::Account @address='xrb_address3'>
+
 
   # Iterating
   accounts.each do |account|

@@ -2,7 +2,7 @@
 
 `Nano::Account` is used to interact with a Nano account.
 
-If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)` since `count` is the only required parameter of `account_history`.
+If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)`.
 
 ## Standard Methods
 * account_balance

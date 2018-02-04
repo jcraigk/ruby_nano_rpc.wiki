@@ -1,10 +1,6 @@
 # Account
 
-`Nano::Account` is used to interact with a Nano account.
-
-If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)`.
-
-To create a new instance, pass it a wallet address:
+`Nano::Account` is used to interact with a Nano account. To create a new instance, pass it a wallet address:
 
 ```ruby
 account = Nano::Account.new('xrb_someaddress1234')
@@ -16,6 +12,8 @@ Now you're ready to call methods on `account`. All raw RPC actions are provided 
 account.balance
 # => 100
 ```
+
+If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)`.
 
 ## Standard Methods
 * account_balance

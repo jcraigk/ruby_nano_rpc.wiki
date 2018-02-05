@@ -3,7 +3,7 @@
 `Nano::Wallet` is used to interact with a Nano wallet and accounts contained within. To create a new instance, pass it a wallet seed:
 
 ```ruby
-wallet = Nano::Wallet.new('A3B9CF')
+wallet = Nano::Wallet.new('A3B9CF...')
 => #<Nano::Wallet:0x007fa72419bc98, @client=#<Nano::Client:0x007fa72419bbf8, @url="localhost:7076">>
 
 wallet.balance

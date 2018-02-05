@@ -4,10 +4,10 @@
 
 ```ruby
 node = Nano::Node.new
-node.available_nano
-# => 133248290
-Nano::Node.available_nano
-# => 133248290
+# => #<Nano::Node:0x00007fa72437ce90 @client=#<Nano::Client:0x007fa72419bbf8, @url="localhost:7076">>
+
+node.version
+# => {"rpc_version"=>1, "store_version"=>10, "node_vendor"=>"RaiBlocks 9.0"}
 ```
 
 All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.

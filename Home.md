@@ -5,6 +5,6 @@
 * [Nano::Wallet](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Wallet)
 
 ### Example Workflows
-* [Wallet and Account Management](https://github.com/jcraigk/ruby_nano_rpc/wiki/Wallet-and-Account-Management)
+* [Wallet and Account Lifecycle](https://github.com/jcraigk/ruby_nano_rpc/wiki/Wallet-and-Account-Lifecycle)
 * [Sending Nano](https://github.com/jcraigk/ruby_nano_rpc/wiki/Sending-Nano)
 * [Node Interaction](https://github.com/jcraigk/ruby_nano_rpc/wiki/Node-Interaction)

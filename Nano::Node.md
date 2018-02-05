@@ -1,6 +1,6 @@
 # Node
 
-`Nano::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.  All methods are provided at both the class and instance levels.
+`Nano::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.
 
 ```ruby
 node = Nano::Node.new

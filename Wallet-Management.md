@@ -61,8 +61,11 @@ wallet.accounts.size
 wallet2.accounts.size
 # => 1
 account = wallet.accounts.first
-account.address
+# => #<Nano::Account:0x00000000019cb890 @address="xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001", @client=#<Nano::Client:0x000000000100ef28 @host="localhost", @port=7076>>
+address = account.address
 # => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
+wallet.contains?(address)
+# => true
 ```
 
 Now we'll remove the first account.
@@ -72,9 +75,11 @@ wallet.remove_account(wallet.accounts.first)
 # => true
 wallet.accounts.size
 # => 1
+wallet.contains?(address)
+# => false
 ```
 
-And now let's just destroy the entire second wallet.
+Now let's destroy the second wallet including all accounts contained within.
 
 ```ruby
 wallet.destroy

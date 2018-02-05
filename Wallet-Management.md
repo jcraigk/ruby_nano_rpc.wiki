@@ -41,6 +41,10 @@ wallet2 = node.create_wallet
 # => #<Nano::Wallet:0x00000000013283a8 @seed="D396C705495B09C4BAAED0187FCFE09F7BE9AF44C72A7FC2D00E4E28C04B8EB2", @client=#<Nano::Client:0x000000000100ef28 @host="localhost", @port=7076>>
 wallet2.seed
 # => "D396C705495B09C4BAAED0187FCFE09F7BE9AF44C72A7FC2D00E4E28C04B8EB2"
+wallet2.representative
+# => "xrb_1stofnrxuz3cai7ze75o174bpm7scwj9jn3nxsn8ntzg784jf1gzn1jjdkou"
+wallet2.work
+# => ""
 ```
 
 We'll move our first account into the second wallet.
@@ -61,4 +65,20 @@ account.address
 # => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
 ```
 
-More coming...
+Now we'll remove the first account.
+
+```ruby
+wallet.remove_account(wallet.accounts.first)
+# => true
+wallet.accounts.size
+# => 1
+```
+
+And now let's just destroy the entire second wallet.
+
+```ruby
+wallet.destroy
+# => {}
+wallet.accounts
+# Nano::InvalidRequest (Invalid request: Wallet not found)
+```

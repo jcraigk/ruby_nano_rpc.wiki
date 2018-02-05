@@ -8,9 +8,6 @@ accounts = Nano::Accounts.new(%w[xrb_someaddress1234 xrb_someaddress5678])
 
 accounts.balances
 # => {"xrb_someaddress1234"=>100, "xrb_someaddress5678"=>200}
-
-accounts.first.balance
-# => 100
 ```
 
 All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.

@@ -27,6 +27,7 @@ If a method requires only a single argument, the argument literal can be passed 
 * bootstrap_any
 * chain(block:, count:)
 * deterministic_key(seed:, index:)
+* frontier_count
 * history(hash:, count:)
 * keepalive(address: port:)
 * key_create
@@ -66,5 +67,6 @@ If a method requires only a single argument, the argument literal can be passed 
 * account_containing_block(hash:)
 * available_nano
 * create_wallet
+* num_frontiers
 * pending_exists?(hash:)
 * work_valid?(work:, hash:)

@@ -27,7 +27,6 @@ If a method requires only a single argument, the argument literal can be passed 
 * delegators
 * delegators_count
 * frontiers(count:)
-* frontier_count
 * ledger(count:[, representative:, weight:, pending:, sorting:])
 * validate_account_number
 * pending(count:[, threshold:, exists:])

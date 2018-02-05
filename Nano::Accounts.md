@@ -4,8 +4,11 @@
 
 ```ruby
 accounts = Nano::Accounts.new(%w[xrb_someaddress1234 xrb_someaddress5678])
+# => #<Nano::Accounts:0x00007fa7243a60b0 @addresses=["xrb_someaddress1234", "xrb_someaddress5678"], @client=#<Nano::Client:0x007fa72419bbf8, @url="localhost:7076">>
+
 accounts.balances
 # => {"xrb_someaddress1234"=>100, "xrb_someaddress5678"=>200}
+
 accounts.first.balance
 # => 100
 ```

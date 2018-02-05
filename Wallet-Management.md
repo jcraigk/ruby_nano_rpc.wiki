@@ -45,7 +45,7 @@ We'll move our first account into the second wallet.
 accounts.first.move(from: wallet, to: wallet2)
 ```
 
-Now let's re-query our wallets to see their accounts:
+Now let's re-query our wallets to see their accounts.
 
 ```ruby
 wallet.accounts.size

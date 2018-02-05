@@ -5,7 +5,7 @@ node = Nano::Node.new
 # => #<Nano::Node:0x0000000001a44dd0 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
 
 wallet = node.create_wallet
-=> #<Nano::Wallet:0x0000000001945a38 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
+# => #<Nano::Wallet:0x0000000001945a38 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
 
 wallet.seed
 # => 'A0BD2ED02A3F4718FF241EB763B7EEE053B362311B15567EA9D8D547A6D695BF'
@@ -15,7 +15,7 @@ Now we create a few accounts.
 
 ```ruby
 accounts = wallet.create_accounts(count: 3)
- => #<Nano::Accounts:0x0000000001997630 @addresses=["xrb_1a6juq686ztbiduiuwcco7xg1kewhss6778co4n7pw3h7nne9dxed3rg57cy", "xrb_3j3cnbas9y3f9db7tb8jewmhrwfho8xuiwrhrkb9cofw5ydy7o8atcihmrj6", "xrb_18a3tdygaaeyt9kdtau3884z6o54kmfr3tcnmsxrbubpqkp5yxxw8fapdirb"], @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
+# => #<Nano::Accounts:0x0000000001997630 @addresses=["xrb_1a6juq686ztbiduiuwcco7xg1kewhss6778co4n7pw3h7nne9dxed3rg57cy", "xrb_3j3cnbas9y3f9db7tb8jewmhrwfho8xuiwrhrkb9cofw5ydy7o8atcihmrj6", "xrb_18a3tdygaaeyt9kdtau3884z6o54kmfr3tcnmsxrbubpqkp5yxxw8fapdirb"], @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
 ```
 
 Look at the public address on the first account we just created.
@@ -99,5 +99,5 @@ wallet.destroy
 # => {}
 
 wallet.accounts
-# Nano::InvalidRequest (Invalid request: Wallet not found)
+# => Nano::InvalidRequest (Invalid request: Wallet not found)
 ```

@@ -37,7 +37,7 @@ If a method requires only a single argument, the argument literal can be passed 
 * wallet_export
 * wallet_frontiers
 * wallet_locked
-* wallet_pending(count:[, threshold, source:])
+* wallet_pending(count:[, threshold:, source:])
 * wallet_representative
 * wallet_representative_set(representative:)
 * wallet_republish(count:)

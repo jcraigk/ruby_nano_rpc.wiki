@@ -2,7 +2,7 @@ Information about a node can be obtained through the `Nano::Node` object.  To co
 
 ```ruby
 node = Nano::Node.new
-# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @host="localhost", @port=7076>>
+# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
 ```
 
 If you're connecting to localhost:7076 you don't need to configure the client at all.  If you are going to connect to a single remote host, you can set host/port on `Nano::Client` at the class level to affect all proxy objects.
@@ -16,10 +16,10 @@ If you want to connect to multiple nodes, you can configure a client instance an
 
 ```ruby
 client = Nano::Client.new(host: 'mynanonode', port: 9999)
-# => #<Nano::Client:0x00007fb4c92c9040 @host="mynanonode", @port=9999>
+# => #<Nano::Client:0x00007fb4c92c9040 @url="mynanonode:9999">
 
 node = Nano::Node.new(client: client)
-# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @host="mynanonode", @port=9999>>
+# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @url="mynanonode:9999">>
 ```
 
 Now let's get information about the node/network.

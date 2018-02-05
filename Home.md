@@ -6,3 +6,4 @@
 
 ### Example Workflows
 * [Wallet Management](https://github.com/jcraigk/ruby_nano_rpc/wiki/Wallet-Management)
+* [Node Interaction](https://github.com/jcraigk/ruby_nano_rpc/wiki/Node-Interaction)

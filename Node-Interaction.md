@@ -38,7 +38,7 @@ Let's look at the state of the network.
 node.block_count
 # => {"count"=>2411012, "unchecked"=>3156372}
 
-node.available_nano
+node.total_supply
 # => 133248291220723000000000000000000000001
 ```
 

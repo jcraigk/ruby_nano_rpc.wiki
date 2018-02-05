@@ -1,4 +1,4 @@
-Once you have a `Nano::Wallet` containing `Nano::Accounts`, you're ready to send some Nano!  You need to know the `Wallet`'s `seed`.
+Once you have a `Nano::Wallet` containing `Nano::Accounts`, you're ready to send some Nano!  You need to know the wallet's `seed`.
 
 *Work in progress*
 

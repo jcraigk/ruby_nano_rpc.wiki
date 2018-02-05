@@ -1,7 +1,7 @@
 To create a new wallet, we connect to our local node and ask it to create one.
 
 ```ruby
-wallet = Nano::Node.create_wallet
+wallet = Nano::Node.new.create_wallet
 ```
 
 Let's look at the secret - careful, don't let others see this!
@@ -42,7 +42,7 @@ wallet2 = Nano::Node.create_wallet
 We'll move our first account into the second wallet.
 
 ```ruby
-accounts.first.move(from: wallet.seed, to: wallet2.seed)
+accounts.first.move(from: wallet, to: wallet2)
 ```
 
 Now let's re-query our wallets to see their accounts:

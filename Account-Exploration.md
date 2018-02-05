@@ -1,4 +1,5 @@
-*This section is a work in progress.*
+**This section is a work in progress.**
+
 Instantiate a new `Nano::Account` object by passing in a valid Nano address.  These start with `xrb_` or `nano_`.
 
 ```ruby

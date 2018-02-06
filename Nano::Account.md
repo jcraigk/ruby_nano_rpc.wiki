@@ -12,7 +12,7 @@ account.balance
 
 All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
-If a method requires only a single argument, the argument literal can be passed without the key.  For example, `account_history(3)` is the same as `account_history(count: 3)`.
+If a method requires only a single argument, the argument literal can be passed without the key.  For example, `history(3)` is the same as `history(count: 3)`.
 
 ## Standard Methods
 * account_balance

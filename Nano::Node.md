@@ -67,6 +67,12 @@ If a method requires only a single argument, the argument literal can be passed 
 * account_containing_block(hash:)
 * available_nano
 * create_wallet
+* krai_from(amount:)
+* krai_to(amount:)
+* mrai_from(amount:)
+* mrai_to(amount:)
 * num_frontiers
 * pending_exists?(hash:)
+* rai_from(amount:)
+* rai_to(amount:)
 * work_valid?(work:, hash:)

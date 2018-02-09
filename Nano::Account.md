@@ -33,6 +33,7 @@ If a method requires only a single argument, the argument literal can be passed 
 * validate_account_number
 * pending(count:[, threshold:, exists:])
 * payment_wait(amount:, timeout:)
+* receive(wallet:, block:[, work: ])
 * work_get
 * work_set
 

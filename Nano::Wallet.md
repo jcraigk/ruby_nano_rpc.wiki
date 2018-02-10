@@ -12,8 +12,6 @@ wallet.balance
 
 All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
-If a method requires only a single argument, the argument literal can be passed without the key. For example, change_password('password') is the same as change_password(new_password: 'password').
-
 ## Standard Methods
 * account_create([work:])
 * accounts_create(count:[, work:])
@@ -63,7 +61,7 @@ If a method requires only a single argument, the argument literal can be passed 
 * init_payment
 * locked?
 * move_accounts(to:, accounts:)
-* password_valid?(password:)'
+* password_valid?(password:)
 * pending_balance (alias: balance_pending)
 * pending_balances([threshold:]) (alias: balances_pending)
 * pending_blocks(count:[, threshold:, source:]) (alias: blocks_pending)

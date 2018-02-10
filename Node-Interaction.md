@@ -38,8 +38,8 @@ node.total_supply
 Let's do some basic utility stuff.
 
 ```ruby
-node.krai_from_raw(10000000000000000000000000000000)
-# => {"amount"=>10000}
+node.nano_from_raw(amount: 10000000000000000000000000000000)
+# 10000
 
 node.key_create
 # => {"private"=>"DF206504106CE8B51D46F26AEA9FF41D764AB9E6E9059651AE97C22D15A92218", "public"=>"04371A7D53CED8AFF75CEF4D7360BD283AE10CFF94E3E4E072C4AD632DC0F12C", "account"=>"xrb_133q5byo9mprozuosutfgfidtc3tw68hz795wmi97j7feepw3wbe9xp1pzwg"}

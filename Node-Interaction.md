@@ -1,18 +1,11 @@
-Information about a node can be obtained through the `Nano::Node` object.  To connect to the default host/port, just call `new`.
+Information about a node can be obtained through the `Nano::Node` object.  To connect to the default host/port (`localhost:7076`), call `new` without parameters.
 
 ```ruby
 node = Nano::Node.new
 # => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
 ```
 
-If you're connecting to localhost:7076 you don't need to configure the client at all.  If you are going to connect to a single remote host, you can set host/port on `Nano::Client` at the class level to affect all proxy objects.
-
-```ruby
-Nano::Client.host = 'mynanonode'
-Nano::Client.port = 9999
-```
-
-If you want to connect to multiple nodes, you can configure a client instance and pass it into a proxy object's initializer.
+To connect to a remote host, you must instantiate `Nano::Client` and pass it to proxy objects.
 
 ```ruby
 client = Nano::Client.new(host: 'mynanonode', port: 9999)

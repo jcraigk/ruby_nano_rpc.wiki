@@ -12,8 +12,6 @@ node.version
 
 All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
-If a method requires only a single argument, the argument literal can be passed without the key.  For example, `krai_from_raw(100)` is the same as `krai_from_raw(amount: 100)`.
-
 ## Standard Methods
 * available_supply
 * block(hash:)

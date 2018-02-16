@@ -1,3 +1,5 @@
+*This wiki is a work in progress, contents subject to change*
+
 ### Proxy Object Referece
 * [Nano::Account](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Account)
 * [Nano::Accounts](https://github.com/jcraigk/ruby_nano_rpc/wiki/Nano::Accounts)

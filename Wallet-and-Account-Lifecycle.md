@@ -20,6 +20,12 @@ Look at the public address on the first account we just created.
 account = accounts.first
 account.address
 # => "xrb_1a6juq686ztbiduiuwcco7xg1kewhss6778co4n7pw3h7nne9dxed3rg57cy"
+
+account.address
+# => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
+
+wallet.contains?(address)
+# => true
 ```
 
 What's the balance and pending_balance on the last one?
@@ -44,29 +50,6 @@ wallet2.representative
 
 wallet2.work
 # => ""
-```
-
-We'll move our first account into the second wallet.
-
-```ruby
-accounts.first.move(from: wallet, to: wallet2)
-```
-
-Now let's re-query our wallets to see their accounts.
-
-```ruby
-wallet.accounts.size
-# => 2
-
-wallet2.accounts.size
-# => 1
-
-account = wallet.accounts.first
-account.address
-# => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
-
-wallet.contains?(address)
-# => true
 ```
 
 Now we'll remove the first account.

@@ -1,7 +1,5 @@
 Once you have a `Nano::Wallet` containing `Nano::Accounts`, you're ready to send some Nano!  You need to know the wallet's `seed`.
 
-*Work in progress*
-
 ```ruby
 wallet = Nano::Wallet.new('A39FJ08F...')
 wallet.send_nano(
@@ -9,4 +7,7 @@ wallet.send_nano(
   to: 'xrb_someaddress456',
   amount: 100
 )
+# => "0E86DD6AD4156B8B6A14D86B7E38670FA33362CA444A033B50260FFE0A6C1C9B"
 ```
+
+That's it!  The node will respond with the resulting block.

@@ -21,7 +21,7 @@ account = accounts.first
 account.address
 # => "xrb_1a6juq686ztbiduiuwcco7xg1kewhss6778co4n7pw3h7nne9dxed3rg57cy"
 
-account.address
+address = account.address
 # => 'xrb_3e3j5tkog48pnny9dmfzj1r16pg8t1e76dz5tmac6iq689wyjfpi00000001'
 
 wallet.contains?(address)

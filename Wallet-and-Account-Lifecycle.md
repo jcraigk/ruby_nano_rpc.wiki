@@ -68,9 +68,9 @@ wallet.contains?(address)
 Now let's destroy the second wallet including all accounts contained within.
 
 ```ruby
-wallet.destroy
+wallet2.destroy
 # => {}
 
-wallet.accounts
+wallet2.accounts
 # => Nano::InvalidRequest (Invalid request: Wallet not found)
 ```

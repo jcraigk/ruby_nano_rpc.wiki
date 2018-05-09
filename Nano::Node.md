@@ -16,14 +16,16 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * available_supply
 * block(hash:)
 * block_account(hash:)
+* block_confirm(hash:)
 * block_count
 * block_count_type
 * block_create(type:, key:, representative:, source:[, work:])
 * blocks(hashes:)
-* blocks_info(hashes:[, pending:, source:])
+* blocks_info(hashes:[, pending:, source:, balance:])
 * bootstrap(address:, port:)
 * bootstrap_any
 * chain(block:, count:)
+* confirmation_history
 * deterministic_key(seed:, index:)
 * frontier_count
 * history(hash:, count:)
@@ -43,9 +45,11 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * receive_minimum
 * receive_minimum_set(amount:)
 * representatives
+* representatives_online
 * republish(hash:[, count:, sources:, destinations:])
 * search_pending(wallet:)
 * search_pending_all
+* stats(type:)
 * stop
 * successors(block:, count:)
 * unchecked(count:)

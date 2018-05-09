@@ -27,7 +27,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * delegators
 * delegators_count
 * frontiers(count:)
-* ledger(count:[, representative:, weight:, pending:, sorting:])
+* ledger(count:[, representative:, weight:, pending:, modified_since:, sorting:])
 * validate_account_number
 * pending(count:[, threshold:, exists:])
 * payment_wait(amount:, timeout:)

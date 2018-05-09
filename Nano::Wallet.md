@@ -27,6 +27,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * send_currency(wallet:, source:, destination:, amount:)
 * search_pending
 * wallet_add(key:[, work:])
+* wallet_add_watch(accounts:)
 * wallet_balance_total
 * wallet_balances([threshold:])
 * wallet_change_seed(seed:)
@@ -34,6 +35,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * wallet_destroy
 * wallet_export
 * wallet_frontiers
+* wallet_ledger
 * wallet_locked
 * wallet_pending(count:[, threshold:, source:])
 * wallet_representative
@@ -46,6 +48,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 ## Helper Methods
 * account_work(account:)
 * add(key:[, work:])
+* add_watch(accounts:)
 * balance
 * balances([threshold:])
 * begin_payment
@@ -59,6 +62,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * export
 * frontiers
 * init_payment
+* ledger
 * locked?
 * move_accounts(to:, accounts:)
 * password_valid?(password:)

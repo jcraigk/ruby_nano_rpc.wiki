@@ -3,8 +3,8 @@
 `Nano::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.
 
 ```ruby
-node = Nano::Node.new
-# => #<Nano::Node:0x00007fa72437ce90 @client=#<Nano::Client:0x007fa72419bbf8, @url="localhost:7076">>
+node = NanoRpc.node
+# => #<NanoRpc::Node:0x007fc7fbfa8410, @url="localhost:7076">
 
 node.version
 # => {"rpc_version"=>1, "store_version"=>10, "node_vendor"=>"RaiBlocks 9.0"}

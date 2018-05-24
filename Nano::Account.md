@@ -4,7 +4,7 @@
 
 ```ruby
 account = NanoRpc.node.account('xrb_3e3j5tkog48pn...')
-# => #<Nano::Account:0x00007fa7243c54d8 @address="xrb_3e3j5tkog48pn...", @node=#<Nano::Node:0x007fa72419bbf8, @url="localhost:7076">>
+# => #<NanoRpc::Account:0x00007fa7243c54d8 @address="xrb_3e3j5tkog48pn...", @node=#<NanoRpc::Node:0x007fa72419bbf8, @url="localhost:7076">>
 
 account.balance
 # => 100

@@ -1,18 +1,15 @@
 Information about a node can be obtained through the `Nano::Node` object.  To connect to the default host/port (`localhost:7076`), call `new` without parameters.
 
 ```ruby
-node = Nano::Node.new
-# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @url="localhost:7076">>
+node = Nano.node
+# => #<Nano::Node:0x0000000001a8e250 @url="localhost:7076">>
 ```
 
-To connect to a remote host, you must instantiate `Nano::Client` and pass it to proxy objects.
+To connect to a remote host, you must instantiate `NanoRpc::Node` and pass it to proxy objects.
 
 ```ruby
-client = Nano::Client.new(host: 'mynanonode', port: 9999)
-# => #<Nano::Client:0x00007fb4c92c9040 @url="mynanonode:9999">
-
-node = Nano::Node.new(client: client)
-# => #<Nano::Node:0x0000000001a8e250 @client=#<Nano::Client:0x000000000100ef28 @url="mynanonode:9999">>
+node = NanoRpc::Node.new(host: 'mynanonode', port: 9999)
+# => #<Nano::Node:0x00007fb4c92c9040 @url="mynanonode:9999">
 ```
 
 Now let's get information about the node/network.

@@ -48,4 +48,5 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * remove(wallet:)
 * representative
 * representative_set(wallet:, representative:)
+* valid?
 * weight

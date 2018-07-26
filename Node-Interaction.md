@@ -1,4 +1,4 @@
-Information about a node can be obtained through the `Nano::Node` object.  To connect to the default host/port (`localhost:7076`), call `new` without parameters.
+Information about a node can be obtained through the `Nano::Node` object.  To connect to the default host/port (`localhost:7076`), call `new` without parameters or `Nano.node` for short.
 
 ```ruby
 node = Nano.node

@@ -1,9 +1,9 @@
-To create a new wallet, we connect to our local node and ask it to create one. Careful with the seed; keep it secret, keep it safe.
+To create a new wallet, we connect to our local node and ask it to create one.
 
 ```ruby
 node = NanoRpc.node
 wallet = node.create_wallet
-wallet.seed
+wallet.id
 # => 'A0BD2ED02A3F4718FF241EB763B7EEE053B362311B15567EA9D8D547A6D695BF'
 ```
 
@@ -42,7 +42,7 @@ Let's create a second wallet.
 
 ```ruby
 wallet2 = node.create_wallet
-wallet2.seed
+wallet2.id
 # => "D396C705495B09C4BAAED0187FCFE09F7BE9AF44C72A7FC2D00E4E28C04B8EB2"
 
 wallet2.representative

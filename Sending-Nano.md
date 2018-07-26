@@ -1,4 +1,4 @@
-Once you have a `Nano::Wallet` containing `Nano::Accounts`, you're ready to send some Nano!  You need to know the wallet's `seed`.  You should always pass the same `id` for a given transaction to ensure you don't send twice!
+Once you have a `Nano::Wallet` containing `Nano::Accounts`, you're ready to send some Nano!  You should always pass the same `id` for a given transaction to ensure you don't send twice!
 
 ```ruby
 wallet = NanoRpc.node.wallet('A39FJ08F...')

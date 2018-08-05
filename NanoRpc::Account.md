@@ -1,6 +1,6 @@
 # Account
 
-`Nano::Account` is used to interact with a Nano account. To create a new instance, pass it an account address:
+`NanoRpc::Account` is used to interact with a Nano account. To create a new instance, pass it an account address:
 
 ```ruby
 account = NanoRpc.node.account('xrb_3e3j5tkog48pn...')

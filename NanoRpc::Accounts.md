@@ -37,7 +37,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 
 ## Examples
 
-### Array-like syntax for instantiating Nano::Account objects from Nano::Accounts:
+### Array-like syntax for instantiating NanoRpc::Account objects from NanoRpc::Accounts:
 
 ```ruby
   accounts = NanoRpc.node.accounts(%w[xrb_address1 xrb_address2 xrb_address3])
@@ -54,7 +54,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
   accounts[2]
   # => <NanoRpc::Account @address='xrb_address3'>
   accounts.third
-  # => <Nano::Account @address='xrb_address3'>
+  # => <NanoRpc::Account @address='xrb_address3'>
 
 
   # Iterating

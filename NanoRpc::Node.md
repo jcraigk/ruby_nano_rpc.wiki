@@ -1,6 +1,6 @@
 # Node
 
-`Nano::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.
+`NanoRpc::Node` is used to interact with a Nano node.  It provides node control methods, network query methods, and utilities.
 
 ```ruby
 node = NanoRpc.node

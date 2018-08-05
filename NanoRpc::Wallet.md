@@ -1,6 +1,6 @@
 # Wallet
 
-`Nano::Wallet` is used to interact with a Nano wallet and accounts contained within. To create a new instance, pass it a wallet id:
+`NanoRpc::Wallet` is used to interact with a Nano wallet and accounts contained within. To create a new instance, pass it a wallet id:
 
 ```ruby
 wallet = NanoRpc.node.wallet('A3B9CF...')

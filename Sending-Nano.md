@@ -16,7 +16,7 @@ That's it!  The node will respond with the resulting block.
 You can also provide `NanoRpc::Account` objects instead of raw addresses:
 
 ```
-account1 = NanoRpc::Account.new('xrb_someaddress123')
+account1 = wallet.accounts.first
 account2 = NanoRpc::Account.new('xrb_someaddress456')
 wallet.send_nano(
   from: account1,

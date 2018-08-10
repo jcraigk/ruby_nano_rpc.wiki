@@ -11,6 +11,8 @@ wallet.send_nano(
 # => "0E86DD6AD4156B8B6A14D86B7E38670FA33362CA444A033B50260FFE0A6C1C9B"
 ```
 
+That's it!  The node will respond with the resulting block.
+
 You can also provide `NanoRpc::Account` objects instead of raw addresses:
 
 ```
@@ -23,6 +25,3 @@ wallet.send_nano(
   id: 1
 )
 ```
-
-
-That's it!  The node will respond with the resulting block.

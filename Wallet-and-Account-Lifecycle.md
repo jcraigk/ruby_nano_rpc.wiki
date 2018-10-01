@@ -7,6 +7,8 @@ wallet.id
 # => 'A0BD2ED02A3F4718FF241EB763B7EEE053B362311B15567EA9D8D547A6D695BF'
 ```
 
+**Note: the `wallet id` is NOT the same as the `wallet seed`.  The seed is not provided over RPC and must be fetched from the node itself via command line.  You should always fetch the seed for every created wallet in order to ensure disaster recovery.**
+
 Now we create a few accounts.
 
 ```ruby

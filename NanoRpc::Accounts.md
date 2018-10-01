@@ -30,10 +30,7 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * []
 * <<
 * each
-* first
-* second
-* third
-* last
+* to_a
 
 ## Examples
 
@@ -45,17 +42,6 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
   # Retrieving by index
   accounts[0]
   # => <NanoRpc::Account @address='xrb_address1'>
-  accounts.first
-  # => <NanoRpc::Account @address='xrb_address1'>
-  accounts[1]
-  # => <NanoRpc::Account @address='xrb_address2'>
-  accounts.first
-  # => <NanoRpc::Account @address='xrb_address2'>
-  accounts[2]
-  # => <NanoRpc::Account @address='xrb_address3'>
-  accounts.third
-  # => <NanoRpc::Account @address='xrb_address3'>
-
 
   # Iterating
   accounts.each do |account|
@@ -69,4 +55,8 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
   accounts << 'xrb_address4'
   accounts[3]
   # => <NanoRpc::Account @address='xrb_address4'>
+
+  # Converting to array
+  accounts.to_a
+  # => [<NanoRpc::Account @address='xrb_address1'>, <NanoRpc::Account @address='xrb_address2'>, <NanoRpc::Account @address='xrb_address3'>]
 ```

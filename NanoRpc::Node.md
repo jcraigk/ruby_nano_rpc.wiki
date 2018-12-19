@@ -24,8 +24,13 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * blocks_info(hashes:[, pending:, source:, balance:])
 * bootstrap(address:, port:)
 * bootstrap_any
+* bootstrap_lazy(hash:[, force:])
+* bootstrap_status
 * chain(block:, count:)
+* confirmation_active
 * confirmation_history
+* confirmation_info(root:,[ contents:, representatives:])
+* confirmation_quorum([peer_details:])
 * deterministic_key(seed:, index:)
 * frontier_count
 * history(hash:, count:)
@@ -36,6 +41,8 @@ All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-pro
 * krai_to_raw(amount:)
 * mrai_from_raw(amount:)
 * mrai_to_raw(amount:)
+* node_id
+* node_id_delete
 * payment_wait(account:, amount:, timeout:)
 * peers
 * pending_exists(hash:)

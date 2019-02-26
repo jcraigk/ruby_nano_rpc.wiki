@@ -10,15 +10,7 @@ accounts.balances
 # => {"xrb_someaddress1234"=>100, "xrb_someaddress5678"=>200}
 ```
 
-All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
-
-## Standard Methods
-
-* account_move(wallet:, source:)
-* accounts_balances
-* accounts_create(wallet:, count:[, work:])
-* accounts_frontiers
-* accounts_pending(count:[, threshold:, source:])
+All accounts-specific [documented RPC actions](https://github.com/nanocurrency/nano-node/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
 ## Helper Methods
 

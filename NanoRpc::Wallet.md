@@ -10,40 +10,7 @@ wallet.balance
 # => 1000
 ```
 
-All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
-
-## Standard Methods
-* account_create([work:])
-* accounts_create(count:[, work:])
-* account_list
-* account_remove(account:)
-* password_change(password:)
-* password_enter(password:)
-* password_valid
-* payment_begin
-* payment_init
-* payment_end(account:)
-* receive(account:, block:[, work:])
-* send_currency(wallet:, source:, destination:, amount:)
-* search_pending
-* wallet_add(key:[, work:])
-* wallet_add_watch(accounts:)
-* wallet_balance_total
-* wallet_balances([threshold:])
-* wallet_change_seed(seed:)
-* wallet_contains(account:)
-* wallet_destroy
-* wallet_export
-* wallet_frontiers
-* wallet_ledger
-* wallet_locked
-* wallet_pending(count:[, threshold:, source:])
-* wallet_representative
-* wallet_representative_set(representative:)
-* wallet_republish(count:)
-* wallet_work_get
-* work_get
-* work_set
+All wallet-specific [documented RPC actions](https://github.com/nanocurrency/nano-node/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
 ## Helper Methods
 * account_work(account:)

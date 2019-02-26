@@ -20,7 +20,7 @@ All wallet-specific [documented RPC actions](https://github.com/nanocurrency/nan
 * balances([threshold:])
 * begin_payment
 * change_password(new_password:)
-* change_seed(new_seed:)
+* change_seed(new_seed:, count:)
 * contains?(account:)
 * create_account([work:])
 * create_accounts([work:])
@@ -28,6 +28,7 @@ All wallet-specific [documented RPC actions](https://github.com/nanocurrency/nan
 * enter_password(password:)
 * export
 * frontiers
+* hisatory(modified_since:)
 * init_payment
 * ledger
 * locked?

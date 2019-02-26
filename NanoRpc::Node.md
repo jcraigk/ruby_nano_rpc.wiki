@@ -15,7 +15,8 @@ All node-specific and miscellaneous [documented RPC actions](https://github.com/
 ## Helper Methods
 * account_containing_block(hash:)
 * available_nano
-* create_wallet
+* clear_stats
+* create_wallet(seed:)
 * knano_from(amount:)
 * knano_to(amount:)
 * mnano_from(amount:)

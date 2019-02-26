@@ -10,30 +10,7 @@ account.balance
 # => 100
 ```
 
-All [documented RPC actions](https://github.com/clemahieu/raiblocks/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
-
-## Standard Methods
-* account_balance
-* account_block_count
-* account_info
-* account_create(wallet:[, work:])
-* account_history(count:)
-* account_move(wallet:, source:, accounts:)
-* account_key
-* account_remove(wallet:)
-* account_representative
-* account_representative_set(wallet:, representative:)
-* account_weight
-* delegators
-* delegators_count
-* frontiers(count:)
-* ledger(count:[, representative:, weight:, pending:, modified_since:, sorting:])
-* validate_account_number
-* pending(count:[, threshold:, exists:])
-* payment_wait(amount:, timeout:)
-* receive(wallet:, block:[, work: ])
-* work_get
-* work_set
+All account-specific [documented RPC actions](https://github.com/nanocurrency/nano-node/wiki/RPC-protocol) are provided as methods. There are also helper methods that ease interaction with the API.
 
 ## Helper Methods
 * balance
